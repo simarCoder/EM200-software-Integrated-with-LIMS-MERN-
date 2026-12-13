@@ -1,6 +1,14 @@
 # Erba EM200 Biochemistry — Labora+ LIMS Bridge
 
-A fast, lightweight Windows desktop application (PySide6) that connects **Erba EM200 / EM360** biochemistry analyzers to **Labora+ LIMS** (MERN / Flask stack). It listens for analyzer results over TCP using the **ASTM E1394-97** protocol, stores every sample safely in a local SQLite database, and automatically syncs results to your LIMS server with offline retry support.
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PySide6](https://img.shields.io/badge/GUI-PySide6%20(Qt)-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
+[![Protocol](https://img.shields.io/badge/Protocol-ASTM%20E1394--97%20TCP-0ea5e9)](https://en.wikipedia.org/wiki/ASTM_E1394)
+[![Live LIMS](https://img.shields.io/badge/Connected%20LIMS-laboralims.vercel.app-0d9488?logo=vercel&logoColor=white)](https://laboralims.vercel.app)
+
+A fast, lightweight Windows desktop application (**Python, PySide6, TCP Sockets, SQLite3 WAL**) that connects **Erba EM200 / EM360** biochemistry analyzers to **[Labora+ LIMS](https://laboralims.vercel.app)** ([Repo](https://github.com/simarCoder/LIMS-Mern-Stack)). It listens for analyzer results over TCP using the **ASTM E1394-97** protocol, stores every sample safely in a local SQLite database, and automatically syncs results to the cloud LIMS REST API with offline retry support and **Fernet + Windows DPAPI** secret encryption.
+
+> **Connected Live Web LIMS:** [https://laboralims.vercel.app](https://laboralims.vercel.app)  
+> **Related Repositories:** [Labora+ LIMS Full-Stack](https://github.com/simarCoder/LIMS-Mern-Stack) · [CBC HL7 Analyzer](https://github.com/simarCoder/cbc-hl7-analyzer)
 
 ---
 
@@ -121,3 +129,9 @@ python main.py
 python build_exe.py
 ```
 The production build will be created at `dist/EM200_LIMS_Bridge/EM200_LIMS_Bridge.exe`.
+
+---
+
+## Author
+
+**Harsimran Singh** · [GitHub](https://github.com/simarCoder) · [LinkedIn](https://www.linkedin.com/in/harsimransingh1009) · [Labora+ LIMS Live](https://laboralims.vercel.app)
