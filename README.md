@@ -8,7 +8,7 @@
 A fast, lightweight Windows desktop application (**Python, PySide6, TCP Sockets, SQLite3 WAL**) that connects **Erba EM200 / EM360** biochemistry analyzers to **[Labora+ LIMS](https://laboralims.vercel.app)** ([Repo](https://github.com/simarCoder/LIMS-Mern-Stack)). It listens for analyzer results over TCP using the **ASTM E1394-97** protocol, stores every sample safely in a local SQLite database, and automatically syncs results to the cloud LIMS REST API with offline retry support and **Fernet + Windows DPAPI** secret encryption.
 
 > **Connected Live Web LIMS:** [https://laboralims.vercel.app](https://laboralims.vercel.app)  
-> **Related Repositories:** [Labora+ LIMS Full-Stack](https://github.com/simarCoder/LIMS-Mern-Stack) · [CBC HL7 Analyzer](https://github.com/simarCoder/cbc-hl7-analyzer)
+> **Related Repositories:** [Labora+ LIMS Full-Stack](https://github.com/simarCoder/LIMS-Mern-Stack) · [Erba H560 CBC Analyzer](https://github.com/simarCoder/CBC-ERBA-ANALYSER)
 
 ---
 
