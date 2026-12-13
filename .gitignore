@@ -1,0 +1,28 @@
+# Secrets & local configuration (NEVER commit .env, config.json, or key files)
+.env
+.env.*
+!.env.example
+config.json
+.em200.key
+*.key
+
+# Local SQLite databases & WAL sidecars
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Logs
+*.log
+
+# PyInstaller & Python artifacts
+dist/
+build/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.vscode/
+.idea/

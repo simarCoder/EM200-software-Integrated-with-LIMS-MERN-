@@ -1,0 +1,8 @@
+{
+    "tcp_ip": "0.0.0.0",
+    "tcp_port": 12377,
+    "lims_enabled": true,
+    "lims_url": "",
+    "lims_auto_sync": true,
+    "retry_interval_sec": 15
+}
